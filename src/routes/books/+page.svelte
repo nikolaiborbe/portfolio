@@ -15,7 +15,7 @@
 				},
 				{
 					title: 'Thermodynamics by Enrico Fermi',
-					href: 'https://materias.df.uba.ar/f4Ba2013c1/files/2012/07/57652344-Thermodynamics-by-Enrico-Fermi.pdf'
+					href: '/books/thermodynamics_fermi.pdf'
 				}
 			]
 		},
