@@ -1,5 +1,26 @@
 # sv
 
+## Writing math in blog posts
+
+Posts in `src/routes/writing/` are Svelte pages. Import `MathFormula` to render
+LaTeX formulas with [KaTeX](https://katex.org/docs/supported.html):
+
+```svelte
+<script lang="ts">
+	import MathFormula from '$lib/components/MathFormula.svelte';
+</script>
+
+<p>Einstein's equation is <MathFormula tex="E = mc^2" />.</p>
+
+<MathFormula display tex={String.raw`\int_0^1 x^2\,dx = \frac{1}{3}`} />
+```
+
+Use `display` for a centered equation on its own line, outside a paragraph.
+Use `String.raw` for formulas containing backslashes or braces to keep LaTeX
+intact. Omit `$` and `$$` delimiters. Formulas include accessible MathML and render
+on the server, so they also work with JavaScript disabled. Invalid formulas show
+their source in red with an error tooltip instead of breaking the page.
+
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
 ## Creating a project
