@@ -37,13 +37,21 @@
 
 	<h2>First attempt</h2>
 	<p>
+		The first attempt went quite badly. It was difficult to fasten the bands and get enough force
+		into the loadcells. It also felt quite dangerous.
+	</p>
+	<p>
 		<a href={firstAttempt}>
 			<img src={firstAttempt} alt="Calibration setup with an orange band stretched horizontally" />
 		</a>
 	</p>
 
 	<h2>Later attempts</h2>
-	<p>These setups worked much better.</p>
+	<p>
+		We found a much better method using some bolts we found in the ground. This was much more
+		stable and let us quickly take a lot of measurements and fit the data nicely to a calibration
+		offset.
+	</p>
 	{#each laterPhotos as photo (photo.src)}
 		<p>
 			<a href={photo.src}><img src={photo.src} alt={photo.alt} loading="lazy" /></a>
