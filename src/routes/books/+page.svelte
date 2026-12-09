@@ -87,18 +87,15 @@
 	}
 </script>
 
-<h1 class="text-4xl">Books</h1>
+<h1>Books</h1>
 
-<br />
-
-<div class="space-y-5">
+<div>
 	{#each bookCategories as category}
 		<section>
-			<h2 class="text-2xl font-semibold">{category.title}</h2>
-			<div class="pl-4">
+			<h2>{category.title}</h2>
+			<div>
 				<!-- svelte-ignore a11y_no_noninteractive_element_interactions, a11y_mouse_events_have_key_events -->
 				<ul
-					class="list-disc"
 					onmouseover={(e) => {
 						const anchor = (e.target as HTMLElement).closest('a');
 						if (anchor?.href) prefetch(anchor.href);
@@ -106,7 +103,7 @@
 				>
 					{#each category.books as book}
 						<li>
-							<a href={book.href} class="text-fg-brand underline hover:no-underline" target="_blank"
+							<a href={book.href} target="_blank"
 								>{book.title}</a
 							>
 						</li>

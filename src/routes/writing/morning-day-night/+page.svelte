@@ -29,20 +29,20 @@
 <TableOfContents {sections} />
 
 <article bind:this={articleEl}>
-	<nav class="print:hidden">
-		<a href="/writing" class="text-sm text-neutral-400 hover:text-neutral-600 no-underline"
+	<nav>
+		<a href="/writing"
 			>← Writings</a
 		>
 	</nav>
 
-	<h1 class="text-4xl mt-4">A Morning, a Day, and a Night</h1>
-	<p class="text-sm text-neutral-500 mt-1">
-		by <span class="font-medium">Nikolai G. Borbe</span> · 7 Apr 2022{#if readingTime}{' '}· {readingTime}{/if}
+	<h1>A Morning, a Day, and a Night</h1>
+	<p>
+		by <span>Nikolai G. Borbe</span> · 7 Apr 2022{#if readingTime}{' '}· {readingTime}{/if}
 	</p>
 
 	<br />
 
-	<h2 id="a-morning" class="text-2xl">A Morning</h2>
+	<h2 id="a-morning">A Morning</h2>
 
 <p>
 	The darkness about the place, the creeping cold air, and the ever now and then grunts, could be
@@ -202,7 +202,7 @@
 
 <br />
 
-<h2 id="a-day" class="text-2xl">A Day</h2>
+<h2 id="a-day">A Day</h2>
 
 <p>
 	Two long hours went by, and slowly they started feeling sick with apprehension. They could hear
@@ -490,7 +490,7 @@
 
 <br />
 
-<h2 id="a-night" class="text-2xl">A Night</h2>
+<h2 id="a-night">A Night</h2>
 
 <p>
 	Nikolai let a few moments pass after Boh had left. He knew that this was his best opportunity to
