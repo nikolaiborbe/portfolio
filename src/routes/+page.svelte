@@ -17,6 +17,8 @@
 	<li><a href="mailto:nikolaiborbe@gmail.com">nikolaiborbe@gmail.com</a></li>
 </ul>
 
+<h2><a href={resolve('/projects')}>Projects</a></h2>
+
 <h2><a href={resolve('/writing')}>Writing</a></h2>
 <ul>
 	<li><a href={resolve('/writing/morning-day-night')}>A morning, a Day, and a Night</a></li>
