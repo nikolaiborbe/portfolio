@@ -7,8 +7,7 @@
 <h2>About me</h2>
 <p>
 	I'm a student at <a href="https://www.ntnu.edu/studies/mtfyma">NTNU</a>
-	studying applied maths and physics. I lead the avionics recovery team at
-	<a href="https://www.propulse.no/">Propulse</a>, and I enjoy making cycling betting programs.
+	studying applied maths and physics.
 </p>
 
 <h2>Links</h2>
