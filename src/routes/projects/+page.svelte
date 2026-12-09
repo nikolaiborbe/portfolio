@@ -75,6 +75,7 @@
 
 
 	<p><video src={video} controls playsinline preload="none"></video></p>
+	<p><a href="https://www.instagram.com/p/DZu0dEvh4FO/">Watch on Instagram</a></p>
 
 	{#each photos as photo (photo.src)}
 		<p>
