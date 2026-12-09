@@ -11,4 +11,5 @@
 
 <ul>
 	<li><a href={resolve('/projects/2-axis-cnc-machine')}>2-axis CNC machine</a></li>
+	<li><a href={resolve('/projects/calibrating-loadcells')}>Calibrating loadcells</a></li>
 </ul>
