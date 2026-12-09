@@ -7,7 +7,7 @@
 <h2>About me</h2>
 <p>
 	I'm a student at <a href="https://www.ntnu.edu/studies/mtfyma">NTNU</a>
-	studying applied maths and physics.
+	studying quantum technology.
 </p>
 
 <h2>Links</h2>
